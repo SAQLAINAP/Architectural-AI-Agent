@@ -1,0 +1,4 @@
+body { background: #0f1720; color: #fff; }
+h1, h2 { color: #fff; }
+button { padding: 8px 12px; border-radius: 6px; border: none; background: #1f2937; color: #fff; cursor: pointer }
+pre { color: #111 }
